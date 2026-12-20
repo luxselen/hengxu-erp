@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.backup
+*.demo_backup
+*.key
+.erp_secret.key
+apikey.txt
+logs/
+uploads/
+build/
+dist/
+packages/
+archive/
